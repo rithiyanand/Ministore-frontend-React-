@@ -1,0 +1,100 @@
+/* --- Product Section Styling --- */
+.product-section {
+    background-color: #ffffff;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    font-size: 1.5rem;
+    color: #222;
+    text-transform: uppercase;
+}
+
+.go-to-shop {
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 3px;
+    transition: 0.3s ease;
+}
+
+.go-to-shop:hover {
+    color: #72aeb6;
+    border-color: #72aeb6;
+}
+
+/* --- Product Card Logic --- */
+.product-card {
+    position: relative;
+}
+
+.image-holder {
+    background-color: #f5f5f5; /* Light gray box for images */
+    overflow: hidden;
+    position: relative;
+    height: 380px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-holder img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+/* Slide-up Add to Cart Bar */
+.cart-overlay {
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+    width: 100%;
+    background: #222222;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s ease-in-out;
+}
+
+.cart-overlay a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+/* Hover States */
+.product-card:hover .cart-overlay {
+    bottom: 0;
+}
+
+.product-card:hover .image-holder img {
+    transform: scale(1.05);
+}
+
+/* --- Details Alignment --- */
+.product-name {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+    margin: 0;
+}
+
+.product-price {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #72aeb6; /* Template's teal price color */
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .image-holder { height: 260px; }
+    .section-title { font-size: 1.1rem; }
+}

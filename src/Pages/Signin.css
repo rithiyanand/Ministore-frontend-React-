@@ -1,0 +1,121 @@
+:root {
+    --brand-teal: #72aeb6;
+    --brand-dark: #222222;
+}
+
+/* GLOBAL FIX */
+html, body, #root {
+    height: 100%;
+    margin: 0;
+}
+
+/* Background Section */
+.signup-hero-bg {
+    min-height: 100vh;
+    width: 100%;
+    font-family: 'Jost', sans-serif;
+
+    background-image: url('https://images.unsplash.com/photo-1510557880182-3d4d3cba3f21?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Dark Overlay */
+.bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+/* Content Wrapper */
+.signup-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Glass Card */
+.glass-signup-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    padding: 45px;
+    border-radius: 18px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+
+    max-width: 420px;
+    width: 100%;
+}
+
+/* Branding */
+.brand-logo-signup {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    color: #ffffff;
+    font-size: 2.2rem;
+}
+
+.brand-logo-signup span {
+    color: var(--brand-teal);
+}
+
+/* Labels */
+.field-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+/* Inputs */
+.glass-input {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border: 1px solid rgba(255, 255, 255, 0.35) !important;
+    color: #ffffff !important;
+    border-radius: 8px;
+    padding: 12px 15px;
+}
+
+.glass-input::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.glass-input:focus {
+    border-color: var(--brand-teal) !important;
+    box-shadow: 0 0 10px rgba(114, 174, 182, 0.3);
+}
+
+/* Button */
+.btn-teal-action {
+    background-color: var(--brand-teal);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn-teal-action:hover {
+    background-color: #5d939a;
+    transform: translateY(-2px);
+}
+
+/* Links */
+.back-home {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: var(--brand-teal) !important;
+}

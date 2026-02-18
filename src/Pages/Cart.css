@@ -1,0 +1,136 @@
+:root {
+    --brand-teal: #72aeb6;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+.cart-bg {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Jost', sans-serif;
+}
+
+/* Background Image - Tech Focus */
+.cart-bg {
+    background-image: url('https://images.unsplash.com/photo-1556656793-062ff9878258?q=80&w=2070&auto=format&fit=crop'); 
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.bg-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.88);
+    z-index: 1;
+}
+
+.cart-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Logo */
+.brand-logo-cart {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.8rem;
+    color: #ffffff;
+    text-decoration: none;
+}
+.brand-logo-cart span { color: var(--brand-teal); }
+
+/* Glass Item Card */
+.glass-cart-item {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.glass-cart-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--brand-teal);
+}
+
+.product-img-wrap {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.product-img-wrap img {
+    max-height: 100px;
+    width: auto;
+    object-fit: contain;
+    transition: 0.5s;
+}
+
+.glass-cart-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Quantity Control */
+.qty-selector {
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 50px;
+    padding: 5px 15px;
+    border: 1px solid var(--glass-border);
+}
+
+.btn-qty {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    transition: 0.2s;
+}
+.btn-qty:hover { color: var(--brand-teal); }
+
+.btn-remove {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+}
+.btn-remove:hover { color: #ff4d4d; }
+
+/* Summary Sidebox */
+.glass-summary {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--brand-teal);
+    border-radius: 15px;
+    position: sticky;
+    top: 20px;
+}
+
+.text-teal { color: var(--brand-teal); }
+
+.btn-checkout-premium {
+    background-color: var(--brand-teal);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: 0.4s;
+}
+
+.btn-checkout-premium:hover {
+    background-color: #5d939a;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(114, 174, 182, 0.4);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .glass-cart-item { text-align: center; padding-bottom: 20px; }
+    .text-end { text-align: center !important; }
+}

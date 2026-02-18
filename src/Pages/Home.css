@@ -1,0 +1,306 @@
+:root {
+    --dark-white: #f8f9fa;
+    --light-black: #333333;
+    --light-grey: #777777;
+}
+
+* {
+    font-family: 'Jost', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+
+.home-carousel-wrapper {
+    background-color: #f1f1f1; /* Your specific Light Gray */
+    height: 85vh; /* Uniform height for both slides */
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* 2. Left Content Styling */
+.carousel-left-text {
+    padding-right: 5%;
+}
+
+.top-label {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #888888;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.carousel-left-text h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.1;
+    color: #222222;
+    margin-bottom: 25px;
+}
+
+.carousel-left-text h1 span {
+    color: #aaaaaa; /* Lighter gray for the second line of text */
+}
+
+.carousel-left-text p {
+    color: #666666;
+    font-size: 1.1rem;
+    max-width: 500px;
+    margin-bottom: 40px;
+}
+
+/* 3. Animated Shop Button */
+.btn-shop-anim {
+    display: inline-block;
+    background-color: #222222;
+    color: #ffffff !important;
+    padding: 16px 45px;
+    font-family: 'Jost', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 2px solid #222222;
+}
+
+.btn-shop-anim:hover {
+    background-color: #000000;
+    transform: translateY(-5px); /* Lift animation */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* 4. Right Image Alignment */
+.carousel-right-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-hero-img {
+    max-height: 500px;
+    width: auto;
+    object-fit: contain;
+    transition: transform 1.5s ease-in-out;
+}
+
+/* Zoom effect on the active slide image */
+.carousel-item.active .main-hero-img {
+    transform: scale(1.05);
+}
+
+/* 5. Custom Navigation Dots (Indicators) */
+#homeHeroCarousel .carousel-indicators [data-bs-target] {
+    background-color: #222222;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    margin: 0 6px;
+    opacity: 0.2;
+}
+
+#homeHeroCarousel .carousel-indicators .active {
+    opacity: 1;
+    width: 30px; /* Makes the active dot an oval */
+    border-radius: 10px;
+}
+
+/* --- Responsive Layout for Mobile --- */
+@media (max-width: 991px) {
+    .home-carousel-wrapper {
+        height: auto;
+        padding: 80px 0;
+    }
+    .carousel-left-text {
+        text-align: center;
+        padding-right: 0;
+        margin-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-hero-img {
+        max-height: 320px;
+    }
+}
+
+/* Products */
+
+/* --- Product Section Styling --- */
+.product-section {
+    background-color: #ffffff;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    font-size: 1.5rem;
+    color: #222;
+    text-transform: uppercase;
+}
+
+.go-to-shop {
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 3px;
+    transition: 0.3s ease;
+}
+
+.go-to-shop:hover {
+    color: #72aeb6;
+    border-color: #72aeb6;
+}
+
+/* --- Product Card Logic --- */
+.product-card {
+    position: relative;
+}
+
+.image-holder {
+    background-color: #f5f5f5; /* Light gray box for images */
+    overflow: hidden;
+    position: relative;
+    height: 380px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-holder img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+/* Slide-up Add to Cart Bar */
+.cart-overlay {
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+    width: 100%;
+    background: #222222;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s ease-in-out;
+}
+
+.cart-overlay a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+/* Hover States */
+.product-card:hover .cart-overlay {
+    bottom: 0;
+}
+
+.product-card:hover .image-holder img {
+    transform: scale(1.05);
+}
+
+/* --- Details Alignment --- */
+.product-name {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+    margin: 0;
+}
+
+.product-price {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #72aeb6; /* Template's teal price color */
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .image-holder { height: 260px; }
+    .section-title { font-size: 1.1rem; }
+}
+
+
+/* Contact  */
+
+/* --- Contact Section Styling (Light Dark Gray) --- */
+.contact-section-bg {
+    background-color: #2c2c2c; /* The Light Dark Gray / Charcoal color */
+    position: relative;
+    width: 100%;
+}
+
+/* Glassmorphism Card for Info */
+.contact-glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.contact-icon-bg {
+    width: 48px;
+    height: 48px;
+    background-color: #72aeb6; /* Your brand teal */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.2rem;
+}
+
+/* Form Styling - Adjusted for Light Dark Gray background */
+.glass-input {
+    background: rgba(255, 255, 255, 0.07) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+    padding: 12px;
+}
+
+.glass-input:focus {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-color: #72aeb6 !important;
+    box-shadow: none;
+    outline: none;
+}
+
+.glass-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.btn-teal-contact {
+    background-color: #72aeb6;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.btn-teal-contact:hover {
+    background-color: #5d939a;
+    transform: translateY(-3px);
+}
+
+/* Text Colors */
+.text-white-50 {
+    color: rgba(255, 255, 255, 0.6) !important;
+}

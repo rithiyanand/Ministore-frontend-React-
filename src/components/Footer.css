@@ -1,0 +1,103 @@
+:root {
+    --dark-white: #f8f9fa;
+    --light-black: #333333;
+    --light-grey: #777777;
+}
+
+body {
+    font-family: 'Jost', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.main-footer {
+    background-color: #f8f8f8; /* Slightly different from the carousel gray to separate sections */
+    border-top: 1px solid #eeeeee;
+}
+
+.footer-logo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.8rem;
+    color: #222;
+}
+
+.footer-logo span {
+    color: #72aeb6; /* Matches your teal price color */
+}
+
+.footer-text {
+    color: #777;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.footer-heading {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    color: #222;
+}
+
+/* Footer Links */
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #666;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #72aeb6;
+    padding-left: 5px;
+}
+
+/* Social Icons */
+.footer-socials a {
+    width: 40px;
+    height: 40px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: 0.3s;
+    border: 1px solid #ddd;
+}
+
+.footer-socials a:hover {
+    background-color: #222;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* Newsletter Form */
+.newsletter-form .form-control {
+    border: 1px solid #ddd;
+    padding: 12px;
+    font-size: 0.9rem;
+}
+
+.newsletter-form .btn {
+    padding: 10px 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+/* Divider & Copyright */
+.footer-divider {
+    border-color: #ddd;
+    opacity: 0.5;
+}
+
+.copyright-text {
+    font-size: 0.85rem;
+    color: #888;
+}
